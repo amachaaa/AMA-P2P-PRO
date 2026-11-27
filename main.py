@@ -12,7 +12,7 @@ from pydantic import BaseModel
 
 app = FastAPI(title="AMA P2P PRO")
 
-BOT_TOKEN = os.environ["9049583867:AAEAmX0-7GnSf5Z3DGXe9hsF11ziVlsHIyc"]
+BOT_TOKEN = os.environ["9049583867:AAHwtJXoX9aEKbD67weBVnvJ7JZG4gfbSiM"]
 OWNER_ID = int(os.environ["8908747830"])
 DB_NAME = "ama_users.db"
 
